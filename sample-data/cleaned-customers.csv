@@ -1,0 +1,6 @@
+name,email,signup_date,price,email_missing
+Adaeze Okafor,adaeze.okafor@example.com,2026-03-12,1200.50,no
+Bola Adeyemi,bola.adeyemi@example.com,2026-03-13,5000,no
+Chidi Nwosu,,2026-03-14,75,yes
+Fatima Bello,fatima.bello@example.com,2026-03-15,40,no
+Emeka Obi,emeka.obi@example.com,not-a-date,free,no

@@ -1,0 +1,13 @@
+{
+  "input": "sample-data/messy-customers.csv",
+  "output": "sample-data/cleaned-customers.csv",
+  "rows_in": 6,
+  "duplicates_removed": 1,
+  "dates_normalised": 3,
+  "prices_converted": 4,
+  "emails_lowercased": 2,
+  "blank_emails_flagged": 1,
+  "names_normalised": 2,
+  "unparsed_dates_left_as_is": 1,
+  "rows_out": 5
+}
